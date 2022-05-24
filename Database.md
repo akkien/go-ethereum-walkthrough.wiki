@@ -1,5 +1,3 @@
-# Database
-
 #### /ethdb/leveldb/leveldb.go
 Below is the real leveldb, field db came from `github.com/syndtr/goleveldb/leveldb`
 
